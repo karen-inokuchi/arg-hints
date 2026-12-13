@@ -1,5 +1,13 @@
-@import url("../ARG/destyle.css");
 /* 全体 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
 .hint-tree {
     width: 90%;
     max-width: 800px;

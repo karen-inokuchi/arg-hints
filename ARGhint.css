@@ -1,0 +1,71 @@
+@import url("../ARG/destyle.css");
+/* 全体 */
+.hint-tree {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+/* 親要素 */
+.hint-parent {
+    margin-bottom: 25px;
+}
+
+/* 親ボタン */
+.hint-parent-button {
+    width: 100%;
+    padding: 15px;
+    background: #444;
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+}
+
+/* 子要素のまとまり */
+.hint-children {
+    display: none;
+    margin-left: 30px;
+    padding-left: 20px;
+    border-left: 2px solid #999;
+}
+
+.hint-children.open {
+    display: block;
+}
+
+/* 子要素 */
+.hint-child {
+    margin-top: 15px;
+    position: relative;
+}
+
+/* 子ボタン */
+.hint-child-button {
+    width: 100%;
+    padding: 12px;
+    background: #eee;
+    color: #333;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* 回答部分 */
+.hint-answer {
+    display: none;
+    margin: 10px 0 15px 20px;
+    padding: 15px;
+    background: #f5f5f5;
+    border-left: 3px solid #999;
+}
+
+.hint-answer.open {
+    display: block;
+}
+
+.hint-answer p {
+    white-space: pre-wrap;
+}
